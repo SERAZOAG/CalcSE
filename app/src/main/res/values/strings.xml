@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Calc SE</string>
+    <string name="multiplicacion">Multiplicacion</string>
+    <string name="resta">Resta</string>
+    <string name="suma">Suma</string>
+    <string name="ingrese_primer_valor">Ingrese Primer Valor</string>
+    <string name="ingrese_segundo_valor">Ingrese Segundo Valor</string>
+    <string name="resultado">Resultado</string>
+    <string name="etResultado">Resultado:</string>
+    <string name="ingrese_el_primer_numero">Ingrese el Primer Numero</string>
+</resources>
